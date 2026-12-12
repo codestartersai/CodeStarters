@@ -34,6 +34,7 @@ const navLinks = [
   ["Programs", "#programs"],
   ["Summer", "#summer"],
   ["Events", "#events"],
+  ["ScholarSAT", "#scholarsat"],
   ["Team", "#team"],
   ["Donate", "#donate"],
 ];
@@ -475,6 +476,58 @@ function HomePage() {
               className="inline-flex items-center gap-2 rounded-full bg-foreground px-8 py-3 font-medium text-background"
             >
               Visit Fire Hacks <ArrowRight className="h-4 w-4" />
+            </a>
+          </motion.div>
+        </section>
+
+        <section id="scholarsat" className="border-t border-border/30 px-6 py-32 md:py-44">
+          <motion.p
+            {...fadeUp(0)}
+            className="mb-6 text-center text-xs uppercase tracking-[3px] text-muted-foreground"
+          >
+            OPEN-SOURCE SAT PREP
+          </motion.p>
+          <motion.h2
+            {...fadeUp(0.1)}
+            className="mb-16 flex flex-wrap items-center justify-center gap-3 text-center text-4xl md:text-6xl"
+          >
+            <img
+              src="/scholarsat-logo.svg"
+              alt="ScholarSAT logo"
+              className="h-10 w-10 md:h-12 md:w-12"
+            />
+            <span>
+              ScholarSAT for <span className="font-serif italic">every student</span>
+            </span>
+          </motion.h2>
+          <motion.div {...fadeUp(0.2)} className="mx-auto mb-16 max-w-5xl">
+            <img
+              src="/scholarsat-preview.jpg"
+              alt="ScholarSAT dashboard preview"
+              className="w-full rounded-2xl border border-border/40 object-cover shadow-2xl"
+            />
+          </motion.div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-4">
+            {[
+              ["3,200+ questions", "Original digital SAT practice with step-by-step explanations."],
+              ["Adaptive mock tests", "Full-length timed tests with estimated 400–1600 score reports."],
+              ["100% free & open source", "No paywalls or trials, built in the open on GitHub."],
+              ["Personalized plans", "Custom daily goals, streak tracking, and mistake review."],
+            ].map(([title, desc], index) => (
+              <motion.div key={title} {...fadeUp(0.3 + index * 0.1)} className="text-center">
+                <h3 className="mb-2 text-base font-semibold">{title}</h3>
+                <p className="text-sm text-muted-foreground">{desc}</p>
+              </motion.div>
+            ))}
+          </div>
+          <motion.div {...fadeUp(0.65)} className="mt-12 flex justify-center">
+            <a
+              href="https://scholarsat.com"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-foreground px-8 py-3 font-medium text-background"
+            >
+              Visit ScholarSAT <ArrowRight className="h-4 w-4" />
             </a>
           </motion.div>
         </section>
